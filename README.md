@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# Nyoh Leonard
+<img src="https://raw.githubusercontent.com/nyohleonard-nlktech/nyohleonard-nlktech/main/assets/profile-banner.svg" alt="Nyoh Leonard — AI/ML and Backend Systems Engineer" width="100%" />
 
-### AI/ML & Backend Systems Engineer
+<br/>
+
+<a href="https://nyoh-leonard.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/nyoh-leonard-8b232936b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:nyohleonard16@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/nyohleonard-nlktech"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 **Building practical software, intelligent systems, and technology that works in real-world conditions.**
 
 Bamenda, Cameroon · Open to collaboration worldwide
-
-[Portfolio](https://nyoh-leonard.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nyoh-leonard-8b232936b/) · [Email](mailto:nyohleonard16@gmail.com)
 
 </div>
 
@@ -28,17 +31,27 @@ I'm also the founder of the **AI & Data Science Lab at NAHPI**, where I’m inte
 - **Core approach:** Build useful systems, test them in practice, and keep learning.
 - **Interested in:** Open-source collaboration, applied AI, research, and engineering opportunities.
 
-## Technical toolkit
+## Tech stack
 
-| Area | Tools and technologies |
-|---|---|
-| Programming | Python |
-| Backend & APIs | FastAPI, Flask |
-| Machine Learning | Scikit-learn, model evaluation, classification, recommendation |
-| Vector search & retrieval | FAISS, pgvector, embeddings |
-| Data & databases | PostgreSQL, MongoDB, Pandas |
-| Apps & deployment | Streamlit, Docker, Cloudflare Workers, Vercel, Render |
-| Developer workflow | Git, GitHub, Postman |
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/FAISS-00599C?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS"/>
+<img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Cloudflare_F Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+
+</div>
 
 ## Featured projects
 
@@ -66,6 +79,15 @@ A selection of projects exploring applied AI, search, education, healthcare, and
 
 More experiments and repositories are available in the [repositories tab](https://github.com/nyohleonard-nlktech?tab=repositories).
 
+## GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=nyohleonard-nlktech&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics for Nyoh Leonard" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nyohleonard-nlktech&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages" width="41%"/>
+
+</div>
+
 ## Recognition & learning
 
 - **UN Millennium Fellow — Class of 2026.**
@@ -77,12 +99,11 @@ More experiments and repositories are available in the [repositories tab](https:
 
 I'm happy to connect with engineers, researchers, founders, students, and organizations working on meaningful technology.
 
-- **Portfolio:** https://nyoh-leonard.vercel.app
-- **LinkedIn:** https://www.linkedin.com/in/nyoh-leonard-8b232936b/
-- **Email:** nyohleonard16@gmail.com
-- **GitHub:** https://github.com/nyohleonard-nlktech
-
 <div align="center">
+
+<a href="https://nyoh-leonard.vercel.app"><img src="https://img.shields.io/badge/Website-nyoh--leonard.vercel.app-0E7490?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
+<a href="https://www.linkedin.com/in/nyoh-leonard-8b232936b/"><img src="https://img.shields.io/badge/LinkedIn-Nyoh%20Leonard-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:nyohleonard16@gmail.com"><img src="https://img.shields.io/badge/Email-nyohleonard16%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 
 *Learn continuously. Build thoughtfully. Ship useful things.*
 
